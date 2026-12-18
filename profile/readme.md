@@ -2,7 +2,8 @@
 
 ### About Us
 
-Agents of SWARM is an online community that exists to inspire and empower creatives to take the next step in their creative endeavors and inspire the next generation of creators.  We’ve built, launched, and cultivated our own ideas, giving us valuable insight into creating high-end experiences. We’re far more invested in empowering great ideas than focusing on who thought of it, and fun fact: we actually like hanging out together.
+Agents of SWARM is a remote game development studio dedicated to crafting extraordinary, unique experiences while educating and empowering creatives to level up their skills. We’re far more invested in bringing great ideas to life than focusing on who thought of it, and fun fact: we actually like hanging out together.
+
 
 [Visit our website](https://agentsofswarm.com)
 
